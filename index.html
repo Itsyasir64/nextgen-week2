@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NextGenLearners — Empowering Minds, Building Futures</title>
+  <meta name="description" content="Virtual internships, mentorship, and certifications for Pakistan's next generation of tech talent.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="logo" href="#top" aria-label="NextGenLearners home">
+        <span class="logo-mark">&lt;/&gt;</span>
+        <span class="logo-text">next<strong>Gen</strong><span class="logo-sub">Learners</span></span>
+      </a>
+      <button class="nav-toggle hamburger" id="hamburgerBtn" aria-label="Toggle navigation" aria-expanded="false" aria-controls="navLinks">
+        <span></span><span></span><span></span>
+      </button>
+      <nav id="siteNav">
+        <ul class="nav-links" id="navLinks">
+          <li><a href="#top">Home</a></li>
+          <li><a href="#offerings">Programs</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#apply">Apply</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="hero-grid" aria-hidden="true"></div>
+      <div class="hero-inner">
+        <p class="eyebrow">// code . learn . innovate . succeed</p>
+        <h1>Empowering Pakistan&rsquo;s Next Generation of Tech Talent<span class="cursor" aria-hidden="true">_</span></h1>
+        <p class="hero-sub">Real projects, real mentors, real momentum. NextGenLearners turns curious beginners into industry-ready developers through hands-on internships built around actual product work.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#apply"><span class="btn-prompt">$</span> apply --internship</a>
+          <a class="btn btn-ghost" href="#offerings">See programs ↓</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="offerings" id="offerings">
+      <div class="section-head">
+        <p class="eyebrow">// our offerings</p>
+        <h2>Everything you need to go from learner to builder</h2>
+      </div>
+
+      <div class="offerings-grid">
+
+        <article class="card">
+          <div class="card-bar"><span></span><span></span><span></span></div>
+          <div class="card-body">
+            <div class="card-icon">💻</div>
+            <h3>Virtual Internships</h3>
+            <p>Ship real features on live codebases, remotely, on a schedule that fits around your studies.</p>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-bar"><span></span><span></span><span></span></div>
+          <div class="card-body">
+            <div class="card-icon">🧭</div>
+            <h3>Mentorship</h3>
+            <p>Weekly 1:1 code reviews with working developers who point out what your degree never taught you.</p>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-bar"><span></span><span></span><span></span></div>
+          <div class="card-body">
+            <div class="card-icon">🎓</div>
+            <h3>Certifications</h3>
+            <p>Finish with a credential that maps to actual shipped work, not just a quiz you passed.</p>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-bar"><span></span><span></span><span></span></div>
+          <div class="card-body">
+            <div class="card-icon">🏆</div>
+            <h3>Hackathons &amp; Competitions</h3>
+            <p>Build under pressure with a team, then defend your work in front of judges from real companies.</p>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-bar"><span></span><span></span><span></span></div>
+          <div class="card-body">
+            <div class="card-icon">🛰️</div>
+            <h3>Webinars &amp; Workshops</h3>
+            <p>Short, practical sessions on the tools and frameworks teams are actually hiring for right now.</p>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <section class="apply" id="apply">
+      <div class="section-head">
+        <p class="eyebrow">// join the cohort</p>
+        <h2>Apply for Internship</h2>
+      </div>
+
+      <form class="application-form" id="applicationForm" novalidate>
+
+        <div class="form-group">
+          <label for="name">Full Name</label>
+          <input type="text" id="name" name="name" placeholder="e.g. Ayesha Khan">
+          <span class="error-message" id="nameError"></span>
+        </div>
+
+        <div class="form-group">
+          <label for="email">Email</label>
+          <input type="text" id="email" name="email" placeholder="e.g. ayesha@email.com">
+          <span class="error-message" id="emailError"></span>
+        </div>
+
+        <div class="form-group">
+          <label for="phone">Phone Number</label>
+          <input type="text" id="phone" name="phone" placeholder="e.g. 03001234567">
+          <span class="error-message" id="phoneError"></span>
+        </div>
+
+        <div class="form-group">
+          <label for="domain">Domain</label>
+          <select id="domain" name="domain">
+            <option value="">-- Select a Domain --</option>
+            <option value="Web Dev">Web Dev</option>
+            <option value="Graphic Design">Graphic Design</option>
+            <option value="AI Tools & Prompt Engineering">AI Tools &amp; Prompt Engineering</option>
+            <option value="Data Science">Data Science</option>
+            <option value="Video Editing">Video Editing</option>
+          </select>
+          <span class="error-message" id="domainError"></span>
+        </div>
+
+        <div class="form-group">
+          <label for="university">University</label>
+          <input type="text" id="university" name="university" placeholder="e.g. FAST-NUCES">
+          <span class="error-message" id="universityError"></span>
+        </div>
+
+        <div class="form-group">
+          <label for="statement">Short Statement</label>
+          <textarea id="statement" name="statement" rows="4" placeholder="Tell us why you want to join..."></textarea>
+          <span class="error-message" id="statementError"></span>
+        </div>
+
+        <button type="submit" class="btn btn-primary"><span class="btn-prompt">$</span> submit --application</button>
+      </form>
+
+      <div id="thankYouMessage" class="thank-you hidden" role="status"></div>
+
+      <div class="submissions" id="submissionsPanel">
+        <h3>My Submissions</h3>
+        <ul id="submissionsList" class="submissions-list"></ul>
+      </div>
+    </section>
+
+    <section class="cta-strip" id="contact">
+      <div class="cta-inner">
+        <h2>Ready to build something real?</h2>
+        <p>Applications for the next intern cohort are open now.</p>
+        <a class="btn btn-primary" href="mailto:info@nextgenlearners.com"><span class="btn-prompt">$</span> apply --internship</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <span class="logo-mark small">&lt;/&gt;</span>
+        <span>nextGenLearners</span>
+      </div>
+      <ul class="social-links">
+        <li><a href="#" aria-label="Facebook"><img src="assests/icons/facebook.svg" alt="" width="18" height="18"></a></li>
+        <li><a href="#" aria-label="Instagram"><img src="assests/icons/instagram.svg" alt="" width="18" height="18"></a></li>
+        <li><a href="#" aria-label="LinkedIn"><img src="assests/icons/linkedin.svg" alt="" width="18" height="18"></a></li>
+        <li><a href="#" aria-label="X (Twitter)"><img src="assests/icons/x.svg" alt="" width="18" height="18"></a></li>
+      </ul>
+      <p class="copyright">&copy; 2026 NextGenLearners. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
